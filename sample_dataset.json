@@ -1,0 +1,102 @@
+[
+  {
+    "input": {
+      "query": "What is the copyright protection period for a published work in the United States?"
+    },
+    "expected_output": "In the United States, works published after January 1, 1978 are protected for the life of the author plus 70 years. For works made for hire, anonymous works, and pseudonymous works, the copyright lasts for 95 years from publication or 120 years from creation, whichever is shorter.",
+    "metadata": {
+      "category": "copyright_duration",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "input": {
+      "query": "Can I use copyrighted material under fair use?"
+    },
+    "expected_output": "Fair use allows limited use of copyrighted material without permission for purposes such as criticism, comment, news reporting, teaching, scholarship, or research. Whether a use qualifies as fair use depends on four factors: (1) purpose and character of use, (2) nature of the copyrighted work, (3) amount used, and (4) effect on the market value. Each case is evaluated individually.",
+    "metadata": {
+      "category": "fair_use",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "input": {
+      "query": "What is the difference between copyright and trademark?"
+    },
+    "expected_output": "Copyright protects original works of authorship such as books, music, and art. Trademark protects words, phrases, symbols, or designs that identify and distinguish the source of goods or services. Copyright protects creative expression, while trademark protects brand identity.",
+    "metadata": {
+      "category": "copyright_basics",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "input": {
+      "query": "Do I need to register my work to have copyright protection?"
+    },
+    "expected_output": "No, copyright protection exists automatically from the moment an original work is fixed in a tangible medium. However, registration with the U.S. Copyright Office provides important legal benefits, including the ability to file lawsuits for infringement and eligibility for statutory damages and attorney's fees.",
+    "metadata": {
+      "category": "copyright_registration",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "input": {
+      "query": "What is a derivative work and do I need permission to create one?"
+    },
+    "expected_output": "A derivative work is a new work based on or derived from one or more existing works, such as translations, adaptations, or modifications. Creating a derivative work requires permission from the copyright owner of the original work, unless the use qualifies as fair use or the original work is in the public domain.",
+    "metadata": {
+      "category": "derivative_works",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "input": {
+      "query": "What items cannot be copyrighted?"
+    },
+    "expected_output": "Items that cannot be copyrighted include: facts, ideas, procedures, processes, systems, methods of operation, concepts, principles, discoveries, titles, names, short phrases, slogans, familiar symbols, mere listings of ingredients, and works that lack sufficient originality or creativity.",
+    "metadata": {
+      "category": "copyright_basics",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "input": {
+      "query": "How long does copyright protection last for works published before 1978?"
+    },
+    "expected_output": "For works published before 1978, copyright duration varies depending on publication date and whether copyright was renewed. Works published between 1928 and 1977 may be protected for 95 years from publication if renewed. Works published before 1928 are generally in the public domain.",
+    "metadata": {
+      "category": "copyright_duration",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "input": {
+      "query": "What is public domain?"
+    },
+    "expected_output": "Public domain refers to creative works that are not protected by intellectual property laws such as copyright, trademark, or patent. Anyone can use public domain works without permission. Works enter the public domain when copyright expires, when the owner dedicates them to the public domain, or when they were created by the U.S. government.",
+    "metadata": {
+      "category": "public_domain",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "input": {
+      "query": "Can AI-generated content be copyrighted?"
+    },
+    "expected_output": "Under current U.S. Copyright Office guidance, works created solely by AI without human authorship cannot be copyrighted. Copyright protection requires human creativity and authorship. However, works that involve human creative input in combination with AI tools may be eligible for copyright protection for the human-authored elements.",
+    "metadata": {
+      "category": "modern_copyright",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "input": {
+      "query": "What is the copyright symbol and do I need to use it?"
+    },
+    "expected_output": "The copyright symbol (©) along with the year of publication and copyright owner's name is a copyright notice. While not required for copyright protection since March 1, 1989, using a copyright notice is recommended as it informs others of the copyright claim and prevents infringers from claiming innocent infringement.",
+    "metadata": {
+      "category": "copyright_basics",
+      "difficulty": "easy"
+    }
+  }
+]
